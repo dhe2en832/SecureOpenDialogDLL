@@ -1,0 +1,10 @@
+; Module definition file for SecureOpenDialog.dll
+; Ensures clean function names without C++ decoration
+
+LIBRARY SecureOpenDialog
+EXPORTS
+    ShowFileDialog      @1
+    ShowFileDialogEx    @2
+    GetSelectedFiles    @3
+    ShowFileDialogW     @4
+    ShowFileDialogExW   @5
